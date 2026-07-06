@@ -1,0 +1,7 @@
+START
+INPUT cost1
+INPUT cost2
+INPUT cost3
+PROCESS sum = cost1 + cost2 + cost3
+DISPLAY sum
+END

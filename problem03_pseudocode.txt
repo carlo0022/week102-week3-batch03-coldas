@@ -1,0 +1,6 @@
+START
+INPUT rate per kilometer
+INPUT distance travelled
+PROCESS product = rate per kilometer * distance travelled
+DISPLAY product
+END

@@ -1,0 +1,6 @@
+Step 1: Start.
+Step 2: Ask for number or rows. 
+Step 3: Ask for number of columns.
+Step 4: Compute product = number of rows * number of columns.
+Step 5: Display product.
+Strp 6: End.

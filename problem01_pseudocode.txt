@@ -1,0 +1,6 @@
+START
+INPUT number of rows
+INPUT number of columns
+PROCESS product = num of rows * num of columns
+DISPLAY product
+END

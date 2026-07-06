@@ -1,0 +1,7 @@
+Step 1: Start.
+Step 2: Ask for the price of first item. Store as item 1.
+Step 3: Ask for the price of second item. Store as item 2.
+Step 4: Ask for the price of third item. Store as item 3.
+Step 5: Compute sum = item 1 + item 2 + item 3.
+Step 6: Display sum.
+Strp 7: End.

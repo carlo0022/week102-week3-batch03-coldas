@@ -1,0 +1,6 @@
+Step 1: Start.
+Step 2: Ask for rate per kilometer. 
+Step 3: Ask for distance travelled.
+Step 4: Compute product = rate per kilometer * distance travelled.
+Step 5: Display product.
+Strp 6: End.

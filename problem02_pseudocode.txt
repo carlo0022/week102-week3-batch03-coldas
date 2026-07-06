@@ -1,0 +1,5 @@
+START
+INPUT length of one side
+PROCESS product = length of one side * 4 sides
+DISPLAY product
+END

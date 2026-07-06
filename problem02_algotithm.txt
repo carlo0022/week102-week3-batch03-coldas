@@ -1,0 +1,5 @@
+Step 1: Start.
+Step 2: Ask for length of one side. 
+Step 4: Compute perimeter = length of one side * 4 sides.
+Step 5: Display product.
+Strp 6: End.
